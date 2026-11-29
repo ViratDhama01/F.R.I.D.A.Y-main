@@ -19,7 +19,7 @@ pip install -r requirements-agent.txt
 python -m friday.app
 ```
 
-Open http://127.0.0.1:5001. `python friday/app.py` also works. The development server defaults to loopback and is intended for local use.
+Open the [FRIDAY dashboard](http://127.0.0.1:5001). `python friday/app.py` also works. The development server defaults to loopback and is intended for local use.
 
 ## Enable natural-language intelligence
 
